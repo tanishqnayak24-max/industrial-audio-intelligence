@@ -1,0 +1,25 @@
+# Python 3.10–3.13 supported (verified on 3.13).
+# Core ML / audio — version floors chosen to match a tested, mutually-compatible set.
+numpy>=1.26,<3
+pandas>=2.1
+scikit-learn>=1.3
+scipy>=1.11
+librosa>=0.10
+soundfile>=0.12
+joblib>=1.3
+xgboost>=2.0
+
+# Deep learning (CPU is fine). For a smaller CPU-only wheel use:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.1
+
+# Dashboard
+streamlit>=1.34
+plotly>=5.20
+matplotlib>=3.7
+
+# Live microphone capture
+#   streamlit-webrtc  -> browser microphone (works when deployed)
+#   sounddevice       -> local server microphone (local runs only)
+streamlit-webrtc>=0.47
+sounddevice>=0.4

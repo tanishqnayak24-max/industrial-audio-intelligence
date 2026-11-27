@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+data_cache/*.npz
+data_cache/demo_audio/*.wav
+data_cache/dataset_metadata.csv
+saved_models/*.joblib
+saved_models/*.pt
+saved_models/*.pkl
+saved_models/anomaly_*
+reports/*.json
+data/real/
